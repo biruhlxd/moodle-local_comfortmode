@@ -1,5 +1,10 @@
 # Changes
 
+## 1.1.2 (2026-12-12)
+
+- Visitors on Moodle 5.0 kept only their first comfort setting: the cookie that holds their choices was written with
+  `&amp;` between the settings. It now always uses a plain `&`.
+
 ## 1.1.1 (2026-11-28)
 
 - Visitors now find Comfort Mode as a button in the bottom corner of every page, opposite the "?" button. In 1.1.0
