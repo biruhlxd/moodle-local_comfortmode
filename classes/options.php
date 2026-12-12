@@ -121,7 +121,7 @@ final class options {
      */
     private static function set_visitor_choices(array $values): void {
         global $CFG;
-        $text = http_build_query($values);
+        $text = http_build_query($values, '', '&');
         if ($values) {
             $_COOKIE[self::COOKIE] = $text;
         } else {
